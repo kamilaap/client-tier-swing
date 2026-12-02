@@ -13,7 +13,7 @@ import com.google.gson.reflect.TypeToken;
 import model.Mahasiswa;
 
 public class MahasiswaApiClient {
-    private static final String BASE_URL = "http://localhost/realtime-application-tier-php/public/mahasiswa";
+    private static final String BASE_URL = "http://127.0.0.1:8000/mahasiswa";
     private final HttpClient client = HttpClient.newHttpClient();
     private final Gson gson = new Gson();
 
